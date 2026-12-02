@@ -46,6 +46,20 @@ window.POSTS = /*POSTS:BEGIN*/[
     "readingTime": 2
   },
   {
+    "slug": "hack-prank-2",
+    "title": "مقلب: اهكر موبايل صاحبك (لينك باسمك في دقيقتين)",
+    "description": "تعمل نسخة من صفحة مقلب الهكر على GitHub Pages برابط باسمك، وتبعتها لصاحبك: ترمينال واهتزاز، وبعدين تقوله إنه مقلب.",
+    "date": "2027-01-14",
+    "tags": [
+      "github",
+      "github-pages",
+      "prank"
+    ],
+    "cover": "assets/blogs/hack-prank-2.webp",
+    "lang": "ar",
+    "readingTime": 2
+  },
+  {
     "slug": "check-links",
     "title": "اللينك ده ملغّم؟ اكشفه قبل ما تفتحه",
     "description": "تفحص أي لينك على VirusTotal قبل ما تفتحه، وتعرف اسم الموقع الحقيقي وعلامات لينكات النصب.",
