@@ -15,7 +15,7 @@ window.POSTS = /*POSTS:BEGIN*/[
     ],
     "cover": "assets/blogs/password-strength.webp",
     "lang": "ar",
-    "readingTime": 3
+    "readingTime": 4
   },
   {
     "slug": "phone-desktop",
