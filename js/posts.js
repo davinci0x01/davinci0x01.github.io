@@ -7,7 +7,7 @@ window.POSTS = /*POSTS:BEGIN*/[
     "slug": "password-strength",
     "title": "الباسورد بتاعك بيتكسر في كام ثانية؟ وإزاي تعمل واحد ميتكسرش",
     "description": "الباسوردات بتتكسر إزاي بجد، والأرقام الحقيقية من Hive Systems وNIST وMicrosoft، و4 قواعد لباسورد ميتكسرش.",
-    "date": "2026-12-17",
+    "date": "2026-12-10",
     "tags": [
       "security",
       "passwords",
@@ -21,7 +21,7 @@ window.POSTS = /*POSTS:BEGIN*/[
     "slug": "phone-desktop",
     "title": "حوّل موبايلك لكمبيوتر لينكس كامل + VS Code بأمر واحد",
     "description": "ديسكتوب لينكس وFirefox وPython وVS Code على أندرويد من غير روت — أمر واحد في Termux، وكل مرة تكتب desktop.",
-    "date": "2026-12-10",
+    "date": "2026-12-03",
     "tags": [
       "linux",
       "termux",
