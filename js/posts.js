@@ -4,6 +4,20 @@
  */
 window.POSTS = /*POSTS:BEGIN*/[
   {
+    "slug": "password-strength",
+    "title": "الباسورد بتاعك بيتكسر في كام ثانية؟ وإزاي تعمل واحد ميتكسرش",
+    "description": "الباسوردات بتتكسر إزاي بجد، والأرقام الحقيقية من Hive Systems وNIST وMicrosoft، و4 قواعد لباسورد ميتكسرش.",
+    "date": "2026-12-17",
+    "tags": [
+      "security",
+      "passwords",
+      "2fa"
+    ],
+    "cover": "assets/blogs/password-strength.webp",
+    "lang": "ar",
+    "readingTime": 3
+  },
+  {
     "slug": "phone-desktop",
     "title": "حوّل موبايلك لكمبيوتر لينكس كامل + VS Code بأمر واحد",
     "description": "ديسكتوب لينكس وFirefox وPython وVS Code على أندرويد من غير روت — أمر واحد في Termux، وكل مرة تكتب desktop.",
