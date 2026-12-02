@@ -5,7 +5,9 @@
 
   var root = document.documentElement.getAttribute('data-root') || '';
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var POSTS = (window.DV && window.POSTS) ? DV.sortPosts(window.POSTS) : [];
+  // Scheduled articles: anything dated after today (viewer's local date) stays out of every list until its day.
+  var today = (function (d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); })(new Date());
+  var POSTS = (window.DV && window.POSTS) ? DV.sortPosts(window.POSTS).filter(function (p) { return !p.date || p.date <= today; }) : [];
 
   function $(sel, ctx) { return (ctx || document).querySelector(sel); }
   function $$(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
