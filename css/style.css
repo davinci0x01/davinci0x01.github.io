@@ -471,13 +471,6 @@ kbd {
 .about-grid .signature { max-width: 300px; }
 @media (max-width: 800px) { .about-grid { grid-template-columns: 1fr; } .about-grid .signature { order: -1; max-width: 200px; margin: 0; } }
 
-.principles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
-.principle { padding: 1.6rem 1.4rem 1.8rem; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background-color .3s; }
-.principle:hover { background: var(--surface); }
-.principle .n { font-family: var(--font-mono); font-size: .7rem; letter-spacing: .1em; color: var(--text-3); }
-.principle h3 { margin: 1.4rem 0 .5rem; font-size: 1.12rem; font-weight: 600; letter-spacing: -.01em; }
-.principle p { margin: 0; color: var(--text-2); font-size: .92rem; }
-
 .focus-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 0 2rem; }
 .focus-list li { display: flex; align-items: baseline; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--line); }
 .focus-list .n { font-family: var(--font-mono); font-size: .7rem; color: var(--text-3); }
@@ -491,11 +484,6 @@ kbd {
 .connect .go { font-family: var(--font-mono); color: var(--text-3); transition: color .2s, transform .35s var(--ease); }
 .connect a:hover .go { color: var(--text); transform: translate(2px, -2px); }
 @media (max-width: 520px) { .connect a { grid-template-columns: 1fr auto; } .connect .handle { display: none; } }
-
-.statement { padding: clamp(3rem, 8vw, 6rem) 0; text-align: center; border-top: 1px solid var(--line); }
-.statement blockquote { margin: 0 auto; max-width: 40rem; font-size: clamp(1.3rem, 3vw, 1.9rem); line-height: 1.35; letter-spacing: -.02em; font-weight: 500; }
-.statement blockquote span { color: var(--text-3); }
-.statement .brand-mark { width: 28px; height: 28px; margin: 0 auto 1.6rem; display: block; }
 
 /* ========== ARTICLE ========== */
 .progress { position: fixed; top: 0; left: 0; right: 0; z-index: 200; height: 2px; pointer-events: none; }

@@ -4,6 +4,20 @@
  */
 window.POSTS = /*POSTS:BEGIN*/[
   {
+    "slug": "phone-desktop",
+    "title": "حوّل موبايلك لكمبيوتر لينكس كامل + VS Code بأمر واحد",
+    "description": "ديسكتوب لينكس وFirefox وPython وVS Code على أندرويد من غير روت — أمر واحد في Termux، وكل مرة تكتب desktop.",
+    "date": "2026-12-10",
+    "tags": [
+      "linux",
+      "termux",
+      "vscode"
+    ],
+    "cover": "assets/blogs/phone-desktop.webp",
+    "lang": "ar",
+    "readingTime": 3
+  },
+  {
     "slug": "install-ubuntu-termux",
     "title": "شرح تثبيت لينكس على الهاتف بدون روت",
     "description": "دليل خطوة بخطوة لتثبيت Ubuntu على Termux عبر Andronix مع كل الأوامر وروابط التحميل.",
