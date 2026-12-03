@@ -452,7 +452,8 @@
       '<meta name="theme-color" content="#050505">\n' +
       '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n' +
       '<link rel="stylesheet" href="' + FONTS + '">\n' +
-      '<link rel="stylesheet" href="' + root + 'css/style.css">\n' + themeInit();
+      '<link rel="stylesheet" href="' + root + 'css/style.css">\n' + themeInit() + '\n' +
+      '<script src="/js/analytics.js" async></script>';
   }
 
   function tagsHtml(tags) {
