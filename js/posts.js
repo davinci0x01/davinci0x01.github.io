@@ -128,6 +128,20 @@ window.POSTS = /*POSTS:BEGIN*/[
     "readingTime": 4
   },
   {
+    "slug": "linux-apps",
+    "title": "بديل فوتوشوب وأوفيس وأوتوكاد وPacket Tracer على موبايلك",
+    "description": "أشهر برامج الكمبيوتر وبديلها المجاني على لينكس الموبايل: إيه اللي بيعمله كل برنامج، وأمر تسطيبه، والمساحة.",
+    "date": "2026-12-05",
+    "tags": [
+      "linux",
+      "termux",
+      "apps"
+    ],
+    "cover": "assets/blogs/linux-apps.webp",
+    "lang": "ar",
+    "readingTime": 5
+  },
+  {
     "slug": "phone-desktop",
     "title": "حوّل موبايلك لكمبيوتر لينكس كامل + VS Code بأمر واحد",
     "description": "ديسكتوب لينكس وFirefox وPython وVS Code على أندرويد من غير روت — أمر واحد في Termux، وكل مرة تكتب desktop.",
