@@ -322,7 +322,7 @@
       if ((m = line.match(RE.youtube))) {
         var vid = youtubeId(m[1]);
         out.push(vid
-          ? '<figure class="embed"><div class="embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/' + vid +
+          ? '<figure class="embed' + (/\/shorts\//.test(m[1]) ? ' embed--short' : '') + '"><div class="embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/' + vid +
             '" title="YouTube video" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></figure>'
           : '<p>' + inline(m[1], ctx) + '</p>');
         i++;
