@@ -139,7 +139,7 @@ window.POSTS = /*POSTS:BEGIN*/[
     ],
     "cover": "assets/blogs/phone-desktop.webp",
     "lang": "ar",
-    "readingTime": 3
+    "readingTime": 4
   },
   {
     "slug": "hacking-prank",
